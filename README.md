@@ -18,6 +18,11 @@ I'm Lilian Lee, an MS in Analytics student at the University of Southern Califor
 
 ### 📂 Projects
 
+**Financial Time Series Forecasting** | [View on GitHub](https://github.com/Lilian40629890/financial-time-series-forecasting)
+- Team project (2 people) forecasting the 10-Year Treasury yield, NASDAQ Composite, and VIX from five years of daily FRED data.
+- Compared ARIMA–GARCH and VAR models with univariate and multivariate LSTM networks on 3-step-ahead forecasts using RMSE, MAE, and MAPE.
+- The statistical models matched or beat the LSTMs on the full testing set, so the LSTMs added complexity without a consistent gain in accuracy.
+
 **Healthcare Readmission Prediction on Vertex AI** | [View on GitHub](https://github.com/Lilian40629890/healthcare-readmission-vertex-ai-pipeline)
 - Team project (4 people) predicting 30-day hospital readmission for 8,038 patients on Google Cloud.
 - Ran the model experiments, comparing five configurations (SMOTE, hyperparameters, feature engineering, Logistic Regression vs. Random Forest) tracked in Vertex AI Experiments. The selected model reached a validation F1 of 0.83.
@@ -27,7 +32,7 @@ I'm Lilian Lee, an MS in Analytics student at the University of Southern Califor
 - Built MySQL + Python pipelines to process 10,000+ coffee roast records and automate roasting parameter recommendations.
 
 **USC Analytics Course Notes** | [View on GitHub](https://github.com/Lilian40629890/usc_analytics_courseinfo)
-- Notes and exam cheat sheets from my MS in Analytics coursework: statistics, predictive analytics, optimization, and business intelligence.
+- Notes and exam cheat sheets from my MS in Analytics coursework: statistics, predictive analytics, optimization, business intelligence, and time series analysis.
 
 ### 🛠️ Tech Stack
 
